@@ -1,0 +1,45 @@
+{
+  "note": "Fictional schematic points only. These are not geographic coordinates or GPS routes.",
+  "locations": {
+    "1": {
+      "name": "Library",
+      "x": 15,
+      "y": 20
+    },
+    "2": {
+      "name": "Dormitory",
+      "x": 40,
+      "y": 20
+    },
+    "3": {
+      "name": "Engineering",
+      "x": 15,
+      "y": 70
+    },
+    "4": {
+      "name": "Recreation",
+      "x": 40,
+      "y": 70
+    },
+    "5": {
+      "name": "Science Hall",
+      "x": 65,
+      "y": 20
+    },
+    "6": {
+      "name": "West Residences",
+      "x": 90,
+      "y": 20
+    },
+    "7": {
+      "name": "Student Center",
+      "x": 65,
+      "y": 70
+    },
+    "8": {
+      "name": "Transit Hub",
+      "x": 90,
+      "y": 70
+    }
+  }
+}
