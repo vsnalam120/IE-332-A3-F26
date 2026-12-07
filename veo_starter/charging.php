@@ -214,5 +214,7 @@ if (!$eligible) {
     }
     echo '</table>';
 }
-
+echo '<h2>Explain</h2>';
+echo '<p><strong>Which saved records decide whether a slot is taken?</strong> Each row in a3_charge_sessions at that location with status = \'charging\' takes one slot. Free slots are a3_locations.charging_slots minus that count. Finishing a charge sets the row to completed, which frees the slot.</p>';
+echo '<p><strong>Why does a charging bike still take a parking spot?</strong> The bike keeps its current_location_id while it charges. It is still physically at that location, so it takes up a parking space even though nobody can ride it.</p>';
 page_end();
