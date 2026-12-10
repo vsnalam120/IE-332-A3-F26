@@ -1,14 +1,28 @@
 <?php
 require_once __DIR__.'/auth.php';
 $user=require_login();
-page_start('VEO student starter | 2026Fall | Three-week project',$user);
+page_start('VEO Bicycle Operations System | IE332',$user);
 ?>
-<p class="success">Your application login and database connection work. You are using the unfinished student starter.</p>
-<p>The starter supplies login/logout, password changes, PDO configuration, session/role helpers, CSRF protection and a common transaction lock. Feature pages contain implementation outlines. They do not save operational changes or display calculated results yet.</p>
-<div class="grid"><section class="card"><h2>Follow one bicycle</h2><p>Receive seeded parts order 11, repair B017 (job 8), charge it, relocate it (transfer 11), then let a customer start and end a ride. Follow the same saved IDs across the system.</p></section><section class="card"><h2>Explain the data</h2><p>Draw an ERD with primary/foreign keys and relationship cardinalities. Build three KPIs, a daily-trip chart and bicycle history from saved records.</p></section><section class="card"><h2>Understand your code</h2><p>Choose one 15-point extension. The code explanation and prediction/test experiment are worth 15 points. Record a group demonstration in which every member presents a separate individual part with their face camera on; disclose real AI use. All marks belong to one group score.</p></section></div>
-<p>There are three application roles and five demonstration accounts. The customer accounts access their own ride orders; staff accounts access operational work. Use a private window or separate browser profile to compare different logins.</p>
-<p><strong>Work locally now.</strong> Use XAMPP to run the required PHP application and database on your own computer. Purdue PHP may or may not become available during the project; do not depend on its return. Any later server deployment is subject to teaching-team instructions. Each teammate has a separate local database; share code and deliberate exports when integrating.</p>
-<p><strong>Start with AI-assisted code reading.</strong> Ask AI to explain every supplied file, distinguish working support from unfinished features, and trace a browser form through PHP to SQL. Verify its claims against the actual code, discuss the explanation as a team, and record your AI use. Read the separately posted IE332_A3_Instructions.pdf; detailed and step-by-step instructions will follow next week.</p>
-<p><strong>Public project page.</strong> Create your own HTML project page and publish it on your existing Purdue personal webspace. It presents the project, evidence and demonstration links; it does not execute the PHP application or connect to its local database.</p>
-<p>Custom extensions require teaching-team approval by the end of November 23, 2026.</p>
+<p class="success">Welcome to the VEO Bicycle Operations System. Sign in to access the application features available to your role.</p>
+
+<p>VEO is a role-based bicycle operations application that coordinates customer rides and the staff processes needed to keep bicycles available and service-ready. The system connects procurement, maintenance, charging, bicycle relocation, and ride activity so that operational updates can be recorded and followed across the application.</p>
+
+<div class="grid">
+    <section class="card">
+        <h2>Role-based access</h2>
+        <p>The application supports three roles: customers, technicians, and managers. Customers access their own ride activity, while technicians and managers use the staff features to complete and oversee operational work. Access is controlled through the user's login and assigned role.</p>
+    </section>
+    <section class="card">
+        <h2>One shared database</h2>
+        <p>All three roles work with the same application database. Procurement receipts, maintenance work, charging activity, bicycle locations, transfers, and ride records are stored centrally, allowing related pages to use consistent bicycle and transaction information.</p>
+    </section>
+    <section class="card">
+        <h2>Connected bicycle workflow</h2>
+        <p>A bicycle's operational history can be followed through the processes that prepare it for use. The project demonstration traces bicycle B017 through parts receipt, maintenance, charging, relocation, and a customer ride, using the corresponding saved records.</p>
+    </section>
+</div>
+
+<p><strong>Using the application.</strong> Sign in with an account assigned to the role you need to test. The pages and actions available depend on that role. Operational actions update the shared records, so subsequent steps should use the saved results from earlier steps rather than treating each page as a separate example.</p>
+
+<p><strong>Project implementation.</strong> The application is built in PHP and uses a MySQL database through PDO. Authentication, session handling, role checks, request protection, and database transaction handling support the operational pages. The completed code and accompanying project documentation describe the workflows, database relationships, and testing evidence.</p>
 <?php page_end(); ?>
